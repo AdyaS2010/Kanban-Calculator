@@ -2,7 +2,7 @@ SHELL = /bin/sh
 
 all: main
 
-CXX = clang++
+CXX = g++
 override CXXFLAGS += -g -Wno-everything
 
 SRCS := $(wildcard src/*.cpp)
