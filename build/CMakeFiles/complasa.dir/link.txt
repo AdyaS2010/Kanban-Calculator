@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcomplasa.a CMakeFiles/complasa.dir/lib/op_add.cpp.o
+/usr/bin/ranlib libcomplasa.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/complasa_tests.dir/tests/test_factorial.cpp.o CMakeFiles/complasa_tests.dir/tests/test_op_add.cpp.o -o complasa_tests  libcomplasa.a libfac.a libcatch2_amalgamated.a 

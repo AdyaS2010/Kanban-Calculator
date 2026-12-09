@@ -15,6 +15,7 @@ using namespace std;
 
 #ifdef CATCH_AMALGAMATED_CUSTOM_MAIN
 
+/*
 int main( int argc, char* argv[] ) {
   // global setup...
 
@@ -27,17 +28,15 @@ int main( int argc, char* argv[] ) {
 }
 
 #else    //Not CATCH_AMALGAMATED_CUSTOM_MAIN
+*/
 
-TEST_CASE("Quick Catch2 test on Factorial", "[Factorial]")
-{
-
-  cout << "Hello Catch2 Build with Catch2 main()\n";
-  cout << "Running tests on Factorial" << endl;
-  REQUIRE(Factorial(1) == 1);
-  REQUIRE(Factorial(2) == 2);
-  REQUIRE(Factorial(3) == 6);
-  REQUIRE(Factorial(4) == 24);
-  REQUIRE(Factorial(5) == 120);
+TEST_CASE("Quick Catch2 Factorial test", "[Factorial]") {
+    REQUIRE(Factorial(1) == 1);
+    REQUIRE(Factorial(2) == 2);
+    REQUIRE(Factorial(3) == 6);
+    REQUIRE(Factorial(4) == 24);
+    REQUIRE(Factorial(5) == 120);
 }
+
 // */
 #endif  //ifndef CATCH_AMALGAMATED_CUSTOM_MAIN

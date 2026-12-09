@@ -1,0 +1,4 @@
+/home/raptor/Kanban-Calculator/build-release/CMakeFiles/fac.dir
+/home/raptor/Kanban-Calculator/build-release/CMakeFiles/hello.dir
+/home/raptor/Kanban-Calculator/build-release/CMakeFiles/edit_cache.dir
+/home/raptor/Kanban-Calculator/build-release/CMakeFiles/rebuild_cache.dir

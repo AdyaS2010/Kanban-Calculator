@@ -1,0 +1,8 @@
+/home/raptor/Kanban-Calculator/build/CMakeFiles/fac.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/hello.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/complasa.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/catch2_amalgamated.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/complasa_tests.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/test.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/edit_cache.dir
+/home/raptor/Kanban-Calculator/build/CMakeFiles/rebuild_cache.dir

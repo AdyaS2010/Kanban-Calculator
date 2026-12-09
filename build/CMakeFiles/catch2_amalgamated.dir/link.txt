@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcatch2_amalgamated.a CMakeFiles/catch2_amalgamated.dir/tests/catch_amalgamated.cpp.o
+/usr/bin/ranlib libcatch2_amalgamated.a
