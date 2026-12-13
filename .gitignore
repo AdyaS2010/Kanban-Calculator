@@ -1,0 +1,4 @@
+build*/
+*.o
+*.bundle
+evidence-*.txt
