@@ -1,9 +1,25 @@
+#include "catch_amalgamated.hpp"
+#include "fac.h"
+
+TEST_CASE("Quick Catch2 Factorial test", "[Factorial]") {
+    REQUIRE(Factorial(1) == 1);
+    REQUIRE(Factorial(2) == 2);
+    REQUIRE(Factorial(3) == 6);
+    REQUIRE(Factorial(4) == 24);
+    REQUIRE(Factorial(5) == 120);
+}
+
 /*
+
+as main.cpp
+
+
+---
 
   Compile with: g++ main.cpp ../src/fac.cpp catch_amalgamated
   Runn with ./a.out
 
-*/
+---
 
 
 //#define CATCH_CONFIG_RUNNER
@@ -41,3 +57,5 @@ TEST_CASE("Quick Catch2 test on Factorial", "[Factorial]")
 }
 // */
 #endif  //ifndef CATCH_AMALGAMATED_CUSTOM_MAIN
+
+*/
