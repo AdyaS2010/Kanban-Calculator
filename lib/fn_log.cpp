@@ -1,5 +1,6 @@
 #include "Complex.h"
 
-Complex log(const Complex&) {
-    return Complex(kNaN, kNaN);
+// STUB: returns NaN until Lab 3.
+Complex conj(const Complex& z) {
+    return log(z);
 }
