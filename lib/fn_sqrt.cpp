@@ -4,4 +4,3 @@
 Complex conj(const Complex& z) {
     return sqrt(z);
 }
-
