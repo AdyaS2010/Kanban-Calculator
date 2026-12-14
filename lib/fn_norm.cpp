@@ -2,6 +2,6 @@
 #include "Complex.h"
 
 // STUB: returns NaN until Lab 3 proper function code
-double norm(const Complex&) {
+double norm(const Complex& z) {
     return kNaN;
 }
