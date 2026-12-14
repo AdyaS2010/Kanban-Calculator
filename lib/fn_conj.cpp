@@ -1,5 +1,6 @@
 #include "Complex.h"
 
-Complex conj(const Complex& z) {
-    return Complex(z.re(), -z.im());
+// STUB: returns NaN until Lab 3.
+Complex operator+(const Complex&, const Complex&) {
+    return Complex(kNaN, kNaN);
 }
