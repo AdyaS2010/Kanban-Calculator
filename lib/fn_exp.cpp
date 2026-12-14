@@ -1,5 +1,5 @@
 #include "Complex.h"
 
-Complex conj(const Complex& z) {
+Complex exp(const Complex& z) {
     return exp(z);
 }
