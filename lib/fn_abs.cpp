@@ -6,5 +6,5 @@
 
 //STUB: returns NaN until Lab 3.
 double abs(const Complex& z) {
-	return kNaN;
+	return std::sqrt(z.re() * z.re() + z.im() * z.im());
 }
