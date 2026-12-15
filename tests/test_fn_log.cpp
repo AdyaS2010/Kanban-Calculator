@@ -1,5 +1,6 @@
 #include "test_helpers.h"
 #include <cmath>
+#define PI 3.1415926538979323846
 
 TEST_CASE("log returns the log of a complex number", "[log]")
 {
