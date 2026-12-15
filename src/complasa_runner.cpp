@@ -9,7 +9,7 @@
 int main () {
     std::cout << "Hello World" << std::endl;
 
-    std::cout << "Factorial test " << Factorial(5) << std::endl;
+    // std::cout << "Factorial test " << Factorial(5) << std::endl;
   
     Complex a(5.0,6.0),b;
 
