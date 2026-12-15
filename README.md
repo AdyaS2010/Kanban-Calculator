@@ -1,3 +1,3 @@
 # CompLASAlib-template
-## Advanced CS Collaborative Project
-- Introduction to Software Development Cycle -
+## *Advanced CS Collaborative Project*
+- Introduction to Software Development Cycle
