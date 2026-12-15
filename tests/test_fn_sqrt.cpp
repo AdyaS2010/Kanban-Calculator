@@ -1,3 +1,5 @@
+#include "test_helpers.h"
+
 TEST_CASE("sqrt returns the sqrt of a complex number", "[sqrt]")
 {
         SECTION("3+5i") {
