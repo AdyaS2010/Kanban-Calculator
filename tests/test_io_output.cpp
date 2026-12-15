@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <sstream>
 #include "test_helpers.h"
 
@@ -16,3 +17,5 @@ TEST_CASE("operator<< writes a+bi", "[output]") {
         CHECK(out.str() == "-1.5+2.5i");
     }
 }
+=======
+>>>>>>> b7ff77d (updated functions & tests)

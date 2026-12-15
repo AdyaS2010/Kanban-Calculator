@@ -1,4 +1,5 @@
 #include "test_helpers.h"
+#include <cmath>
 
 <<<<<<< HEAD
 TEST_CASE("sin returns the complex sine", "[sin]") {

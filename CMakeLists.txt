@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.18)
 project(CompLASAlib VERSION 1.0 LANGUAGES CXX)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -28,7 +29,7 @@ target_compile_options(complasa PRIVATE -Wall -Wextra)
 # ---- Driver program -----------------------------------------------------
 if(COMPLASA_BUILD_RUNNER AND EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/src/complasa_runner.cpp)
   add_executable(complasa_runner src/complasa_runner.cpp)
-  target_link_libraries(complasa_runner PRIVATE complasa)
+  target_link_libraries(complasa_runner PRIVATE complasa fac)
   target_compile_options(complasa_runner PRIVATE -Wall -Wextra)
 endif()
 
