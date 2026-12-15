@@ -1,9 +1,17 @@
-// output and input  (io_output.cpp shown; io_input.cpp is the mirror image)
-#include <ostream>
+#include <istream>
 #include "Complex.h"
 
-// STUB
-std::ostream& operator>>(std::ostream& is, const Complex&) {
-    is << "NaN";
+std::istream& operator>>(std::istream& is, Complex& z) {
+    double re = 0.0, mag = 0.0;
+    char sign = 0, letter = 0;
+    is >> re >> sign >> mag >> letter;
+    if (!is || (sign != '+' && sign != '-') || letter != 'i') {
+        is.setstate(std::ios::failbit);
+        return is;
+    }
+    const double im = (sign == '-') ? -mag : mag;
+    z = Complex(re, im);
     return is;
 }
+
+// this was interesting - sahana you can redo properly as necessary
